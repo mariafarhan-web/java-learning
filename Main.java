@@ -11,5 +11,6 @@ public class Main{
         System.out.println("My name is Maria\n");
         System.out.print("I'm in first year");
         System.out.println("I am learning git");
+        System.out.println("I am practising Git branches!");
     }
 }
